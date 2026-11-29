@@ -1,0 +1,267 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: #202027;
+    color: #fff;
+}
+
+a {
+  text-decoration: none;
+}
+
+a, input, button {
+  font-family: "Montserrat", sans-serif;
+}
+
+a, button {
+  cursor: pointer;
+}
+
+/* Добро пожаловать<br>на мой сайт мини-игр */
+.main {
+    width: 100%;
+    height: 800px;
+    background-color: #E1FF8F;
+    color: #202027;
+    position: relative;
+    padding-left: 120px;
+    padding-top: 196px;
+    overflow: hidden; /* Для звезд */
+}
+
+.header {
+    max-width: 1440px;
+    margin: 0 auto;
+    position: relative;
+    z-index: 2;
+}
+
+.header_content {
+    width: 769px;
+    height: 358px;
+    gap: 48px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start; 
+}
+
+.header_title {
+    height: 156px;
+    font-family: 'Montserrat';
+    font-weight: 700;
+    font-size: 64px;
+    line-height: 78px;
+    letter-spacing: 0px;
+    vertical-align: middle;
+}
+
+.header_subtitle {
+    height: 64px;
+    font-family: 'Montserrat';
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 32px;
+    letter-spacing: 0px;
+    vertical-align: middle;
+}
+
+.header_accent {
+    font-weight: 600;
+}
+
+.header_btn {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    width: 247px;
+    min-height: 66px;
+    padding: 16px 28px;
+    background-color: #202027;
+    border: 1px solid #202027;
+    border-radius: 60px;
+    color: #fff;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 24px;
+    font-weight: 600;
+    line-height: 1.4;
+    text-align: center;
+    cursor: pointer;
+    transition: 1s;
+}
+
+.header_btn:hover {
+    background-color: transparent;
+    color: #202027;
+}
+
+/* Звезды */
+.decor_star {
+    position: absolute;
+    pointer-events: none;
+    z-index: 1;
+}
+
+.decor_star__big {
+    top: 1px;
+    right: 1px;
+}
+
+.decor_star__2 {
+    top: 94px;
+    left: 63px;
+}
+
+.decor_star__3 {
+    top: 69px;
+    left: 156px;
+}
+
+.decor_star__4 {
+    top: 568px;
+    left: 1013px;
+}
+
+.decor_star__5 {
+    top: 538px;
+    left: 948px;
+}
+
+/* Об играх */
+.about {
+    width: 100%;
+    height: 1470px;
+    background-color: #202027;
+    color: #fff;
+    position: relative;
+    padding-left: 119px;
+    padding-top: 94px;
+    overflow: hidden; /* Для звезд */
+}
+
+.about_full {
+    max-width: 1440px;
+    margin: 0 auto;
+    position: relative;
+    z-index: 2;
+}
+
+.about_title {
+    font-size: 64px;
+    font-weight: 700;
+    line-height: 100%;
+    color: #fff;
+    height: 78px;
+    font-family: 'Montserrat';
+    letter-spacing: 0px;
+    vertical-align: middle;
+    margin-bottom: 24px;
+}
+
+.about_description {
+    height: 96px;
+    font-family: 'Montserrat';
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 32px;
+    letter-spacing: 0px;
+    vertical-align: middle;
+    color: #fff;
+    margin-bottom: 72px;
+}
+
+/* Сетка карточек */
+.about_content {
+    display: grid;
+    grid-template-columns: repeat(3, 378px);
+    column-gap: 32px;
+    row-gap: 32px;
+    align-items: start;
+}
+
+/* Карточка */
+.about_game-card {
+    display: flex;
+    flex-direction: column;
+    width: 378px;
+    background-color: #fff;
+    border-radius: 30px;
+    overflow: hidden;
+    color: #202027;
+    transition: transform 1s ease;
+}
+
+.about_game-card:hover {
+    transform: scale(1.03);
+}
+
+.about_game-card:nth-child(1),
+.about_game-card:nth-child(3) {
+    min-height: 473px;
+}
+
+.about_game-card:nth-child(2),
+.about_game-card:nth-child(5) {
+    min-height: 512px;
+}
+
+.about_game-card:nth-child(4),
+.about_game-card:nth-child(6) {
+    min-height: 551px;
+    margin-top: -39px;
+}
+
+.game_image {
+    width: 100%;
+    height: 314px;
+    object-fit: cover;
+    border-radius: 30px;
+}
+
+.game_info {
+    padding: 32px 32px 36px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+}
+
+.game_number {
+    display: inline-block;
+    padding: 8px 16px 10px;
+    background-color: #f7f7f7;
+    border-radius: 52.58px;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 1.1;
+    color: #202027;
+}
+
+.game_name {
+    font-size: 32px;
+    font-weight: 700;
+    line-height: 100%;
+    color: #202027;
+}
+
+/* Звезды */
+.decor_star__1 {
+    top: 77px;
+    right: 1px;
+}
+
+.decor_star__11 {
+    top: 770px;
+    left: 25px;
+}
+
+.decor_star__12 {
+    top: 822px;
+    left: 40px;
+}
+
