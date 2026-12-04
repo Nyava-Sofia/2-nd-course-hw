@@ -1,13 +1,15 @@
+@charset "UTF-8";
 * {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
 }
 
 body {
-    font-family: 'Montserrat', sans-serif;
-    background-color: #202027;
-    color: #fff;
+  font-family: "Montserrat", sans-serif;
+  background-color: #202027;
+  color: #fff;
 }
 
 a {
@@ -27,255 +29,628 @@ a, button {
   padding-right: calc(50% - 600px);
 }
 
-/* Добро пожаловать<br>на мой сайт мини-игр */
+/* Добро пожаловать на мой сайт мини-игр */
 .main {
-    width: 100%;
-    height: 800px;
-    background-color: #E1FF8F;
-    color: #202027;
-    position: relative;
-    /* padding-left: 120px; */
-    padding-top: 196px;
-    overflow: hidden; /* Для звезд */
+  width: 100%;
+  height: 800px;
+  background-color: #E1FF8F;
+  color: #202027;
+  position: relative;
+  /* padding-left: 120px; */
+  padding-top: 196px;
+  overflow: hidden; /* Для звезд */
 }
 
 .header {
-    /* max-width: 1440px; */
-    /* margin: 0 auto; */
-    position: relative;
-    z-index: 2;
+  /* max-width: 1440px; */
+  /* margin: 0 auto; */
+  position: relative;
+  z-index: 2;
 }
 
 .header__content {
-    width: 769px;
-    height: 358px;
-    gap: 48px;
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start; 
+  width: 769px;
+  height: 358px;
+  gap: 48px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
 }
 
 .header__title {
-    height: 156px;
-    font-family: 'Montserrat';
-    font-weight: 700;
-    font-size: 64px;
-    line-height: 78px;
-    letter-spacing: 0px;
-    vertical-align: middle;
+  height: 156px;
+  font-family: "Montserrat";
+  font-weight: 700;
+  font-size: 64px;
+  line-height: 78px;
+  letter-spacing: 0px;
+  vertical-align: middle;
 }
 
 .header__subtitle {
-    height: 64px;
-    font-family: 'Montserrat';
-    font-weight: 400;
-    font-size: 24px;
-    line-height: 32px;
-    letter-spacing: 0px;
-    vertical-align: middle;
+  height: 64px;
+  font-family: "Montserrat";
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 32px;
+  letter-spacing: 0px;
+  vertical-align: middle;
 }
 
 .header__accent {
-    font-weight: 600;
+  font-weight: 600;
 }
 
 .header__btn {
-    display: inline-flex;
-    justify-content: center;
-    align-items: center;
-    gap: 10px;
-    width: 247px;
-    min-height: 66px;
-    padding: 16px 28px;
-    background-color: #202027;
-    border: 1px solid #202027;
-    border-radius: 60px;
-    color: #fff;
-    font-family: 'Montserrat', sans-serif;
-    font-size: 24px;
-    font-weight: 600;
-    line-height: 1.4;
-    text-align: center;
-    cursor: pointer;
-    transition: 1s;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  width: 247px;
+  min-height: 66px;
+  padding: 16px 28px;
+  background-color: #202027;
+  border: 1px solid #202027;
+  border-radius: 60px;
+  color: #fff;
+  font-family: "Montserrat", sans-serif;
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 1.4;
+  text-align: center;
+  cursor: pointer;
+  transition: 1s;
+}
+.header__btn_mobile {
+  display: none;
 }
 
 .header__btn:hover {
-    background-color: transparent;
-    color: #202027;
+  background-color: transparent;
+  color: #202027;
 }
 
 /* Звезды */
 .decor__star {
-    position: absolute;
-    pointer-events: none;
-    z-index: 1;
+  position: absolute;
+  pointer-events: none;
+  z-index: 1;
 }
 
 .decor__star_big {
-    /* top: 1px;
-    right: 1px; */
-    top: 0;
-    right: 0;
+  /* top: 1px;
+  right: 1px; */
+  top: 0;
+  right: 0;
 }
 
 .decor__star_2 {
-    top: 94px;
-    /* left: 63px; */
-    left: calc(50% - 657px);
+  top: 94px;
+  /* left: 63px; */
+  left: calc(50% - 657px);
 }
 
 .decor__star_3 {
-    top: 69px;
-    /* left: 156px; */
-    left: calc(50% - 564px);
+  top: 69px;
+  /* left: 156px; */
+  left: calc(50% - 564px);
 }
 
 .decor__star_4 {
-    top: 568px;
-    /* left: 1013px; */
-    left: calc(50% + 293px);
+  top: 568px;
+  /* left: 1013px; */
+  left: calc(50% + 293px);
 }
 
 .decor__star_5 {
-    top: 538px;
-    /* left: 948px; */
-    left: calc(50% +228px);
+  top: 538px;
+  /* left: 948px; */
+  left: calc(50% + 228px);
 }
 
 /* Об играх */
 .about {
-    width: 100%;
-    height: 1470px;
-    background-color: #202027;
-    color: #fff;
-    position: relative;
-    /* padding-left: 119px; */
-    padding-top: 94px;
-    overflow: hidden; /* Для звезд */
+  width: 100%;
+  height: 1470px;
+  background-color: #202027;
+  color: #fff;
+  position: relative;
+  /* padding-left: 119px; */
+  padding-top: 94px;
+  overflow: hidden; /* Для звезд */
 }
 
 .about__full {
-    /* max-width: 1440px; */
-    /* margin: 0 auto; */
-    position: relative;
-    z-index: 2;
+  /* max-width: 1440px; */
+  /* margin: 0 auto; */
+  position: relative;
+  z-index: 2;
 }
 
 .about__title {
-    font-size: 64px;
-    font-weight: 700;
-    line-height: 100%;
-    color: #fff;
-    height: 78px;
-    font-family: 'Montserrat';
-    letter-spacing: 0px;
-    vertical-align: middle;
-    margin-bottom: 24px;
+  font-size: 64px;
+  font-weight: 700;
+  line-height: 100%;
+  color: #fff;
+  height: 78px;
+  font-family: "Montserrat";
+  letter-spacing: 0px;
+  vertical-align: middle;
+  margin-bottom: 24px;
 }
 
 .about__description {
-    height: 96px;
-    font-family: 'Montserrat';
-    font-weight: 400;
-    font-size: 24px;
-    line-height: 32px;
-    letter-spacing: 0px;
-    vertical-align: middle;
-    color: #fff;
-    margin-bottom: 72px;
+  height: 96px;
+  font-family: "Montserrat";
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 32px;
+  letter-spacing: 0px;
+  vertical-align: middle;
+  color: #fff;
+  margin-bottom: 72px;
 }
 
 /* Сетка карточек */
 .about__content {
-    display: grid;
-    grid-template-columns: repeat(3, 378px);
-    column-gap: 32px;
-    row-gap: 32px;
-    align-items: start;
+  display: grid;
+  grid-template-columns: repeat(3, 378px);
+  -moz-column-gap: 32px;
+       column-gap: 32px;
+  row-gap: 32px;
+  align-items: start;
 }
 
 /* Карточка */
 .about__game-card {
-    display: flex;
-    flex-direction: column;
-    width: 378px;
-    background-color: #fff;
-    border-radius: 30px;
-    overflow: hidden;
-    color: #202027;
-    transition: transform 1s ease;
+  display: flex;
+  flex-direction: column;
+  width: 378px;
+  background-color: #fff;
+  border-radius: 30px;
+  overflow: hidden;
+  color: #202027;
+  transition: transform 1s ease;
 }
 
 .about__game-card:hover {
-    transform: scale(1.03);
+  transform: scale(1.03);
 }
 
 .about__game-card:nth-child(1),
 .about__game-card:nth-child(3) {
-    min-height: 473px;
+  min-height: 473px;
 }
 
 .about__game-card:nth-child(2),
 .about__game-card:nth-child(5) {
-    min-height: 512px;
+  min-height: 512px;
 }
 
 .about__game-card:nth-child(4),
 .about__game-card:nth-child(6) {
-    min-height: 551px;
-    margin-top: -39px;
+  min-height: 551px;
+  margin-top: -39px;
 }
 
 .game__image {
-    width: 100%;
-    height: 314px;
-    object-fit: cover;
-    border-radius: 30px;
+  width: 100%;
+  height: 314px;
+  -o-object-fit: cover;
+     object-fit: cover;
+  border-radius: 30px;
 }
 
 .game__info {
-    padding: 32px 32px 36px;
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 16px;
+  padding: 32px 32px 36px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
 }
 
 .game__number {
-    display: inline-block;
-    padding: 8px 16px 10px;
-    background-color: #f7f7f7;
-    border-radius: 52.58px;
-    font-size: 16px;
-    font-weight: 500;
-    line-height: 1.1;
-    color: #202027;
+  display: inline-block;
+  padding: 8px 16px 10px;
+  background-color: #f7f7f7;
+  border-radius: 52.58px;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.1;
+  color: #202027;
 }
 
 .game__name {
-    font-size: 32px;
-    font-weight: 700;
-    line-height: 100%;
-    color: #202027;
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 100%;
+  color: #202027;
 }
 
 /* Звезды */
 .decor__star_1 {
-    top: 77px;
-    /* right: 1px; */
-    right: 0;
+  top: 77px;
+  /* right: 1px; */
+  right: 0;
 }
 
 .decor__star_11 {
-    top: 770px;
-    /* left: 25px; */
-    left: calc(50% - 695px);
+  top: 770px;
+  /* left: 25px; */
+  left: calc(50% - 695px);
 }
 
 .decor__star_12 {
-    top: 822px;
-    /* left: 40px; */
-    left: calc(50% - 680px);
+  top: 822px;
+  /* left: 40px; */
+  left: calc(50% - 680px);
 }
 
+.mini-games {
+  width: 100%;
+  background-color: #202027;
+  color: #fff;
+  position: relative;
+  padding-top: 46px;
+  padding-bottom: 144px;
+  overflow: hidden;
+}
+.mini-games__full {
+  position: relative;
+  z-index: 2;
+}
+.mini-games__title {
+  font-size: 64px;
+  font-weight: 700;
+  line-height: 78px;
+  color: #fff;
+  margin-bottom: 72px;
+}
+.mini-games__content {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.mini-game {
+  display: flex;
+  justify-content: space-between;
+  background-color: #fff;
+  border-radius: 30px;
+  overflow: hidden;
+  color: #202027;
+  min-height: 500px;
+}
+.mini-game_reverse {
+  flex-direction: row-reverse;
+}
+.mini-game__info {
+  width: 50%;
+  padding: 48px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+.mini-game__name {
+  font-size: 48px;
+  font-weight: 700;
+  line-height: 59px;
+  margin-bottom: 24px;
+}
+.mini-game__descr {
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 32px;
+  margin-bottom: 36px;
+  max-width: 457px;
+}
+.mini-game__btn {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  width: 247px;
+  min-height: 66px;
+  padding: 16px 28px;
+  background-color: #202027;
+  border: 1px solid #202027;
+  border-radius: 60px;
+  color: #fff;
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 142%;
+  transition: 1s;
+}
+.mini-game__btn:hover {
+  background-color: #fff;
+  color: #202027;
+}
+.mini-game__image {
+  width: 50%;
+  height: 500px;
+  -o-object-fit: cover;
+     object-fit: cover;
+  border-radius: 30px;
+}
+
+/* Звезды */
+.decor__star_6 {
+  top: 126px;
+  left: calc(50% + 600px);
+}
+
+.decor__star_7 {
+  top: 93px;
+  left: calc(50% + 557px);
+}
+
+.decor__star_8 {
+  bottom: 65px;
+  left: calc(50% + 599px);
+}
+
+.decor__star_10 {
+  bottom: 45px;
+  left: calc(50% + 529px);
+}
+
+.footer {
+  width: 100%;
+  height: 150px;
+  background-color: #BDED35;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.footer__text {
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 29px;
+  color: #000;
+  text-align: center;
+}
+
+@media (min-width: 768px) and (max-width: 1024px) {
+  .center {
+    padding-left: 24px;
+    padding-right: 24px;
+  }
+  /* Добро пожаловать на мой сайт мини-игр */
+  .main {
+    height: auto;
+    padding-top: 150px;
+    padding-bottom: 75px;
+  }
+  .header__content {
+    width: 100%;
+    max-width: 600px;
+    height: auto;
+    gap: 32px;
+  }
+  .header__title {
+    height: auto;
+    font-size: 48px;
+    line-height: 58px;
+  }
+  .header__subtitle {
+    height: auto;
+    font-size: 20px;
+    line-height: 28px;
+  }
+  .header__btn_desktop {
+    display: none;
+  }
+  .header__btn_mobile {
+    display: inline-flex;
+  }
+  .decor__star_big {
+    width: 450px;
+    top: -50px;
+    right: -120px;
+  }
+  .decor__star_2 {
+    left: 32px;
+  }
+  .decor__star_3 {
+    left: 110px;
+  }
+  .decor__star_4 {
+    top: auto;
+    bottom: 60px;
+    left: auto;
+    right: 60px;
+  }
+  .decor__star_5 {
+    top: auto;
+    bottom: 110px;
+    left: auto;
+    right: 120px;
+  }
+  .about {
+    display: none;
+  }
+  .mini-games {
+    padding-top: 64px;
+    padding-bottom: 80px;
+  }
+  .mini-games__title {
+    font-size: 48px;
+    line-height: 58px;
+    margin-bottom: 48px;
+  }
+  .mini-games__content {
+    gap: 24px;
+  }
+  .mini-games__decor {
+    display: none;
+  }
+  .mini-game {
+    min-height: 360px;
+  }
+  .mini-game__info {
+    padding: 32px;
+    justify-content: center;
+  }
+  .mini-game__name {
+    font-size: 32px;
+    line-height: 39px;
+    margin-bottom: 16px;
+  }
+  .mini-game__descr {
+    font-size: 18px;
+    line-height: 24px;
+    margin-bottom: 24px;
+  }
+  .mini-game__btn {
+    width: 210px;
+    min-height: 55px;
+    font-size: 18px;
+  }
+  .mini-game__image {
+    height: auto;
+    min-height: 360px;
+  }
+  .footer {
+    height: 120px;
+  }
+  .footer__text {
+    font-size: 20px;
+  }
+}
+@media (max-width: 767px) {
+  .center {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+  /* Добро пожаловать на мой сайт мини-игр */
+  .main {
+    height: auto;
+    padding-top: 147px;
+    padding-bottom: 182px;
+  }
+  .header__content {
+    width: 100%;
+    height: auto;
+    align-items: center;
+    text-align: center;
+    gap: 24px;
+  }
+  .header__title {
+    height: auto;
+    font-size: 40px;
+    line-height: 49px;
+    max-width: 262px;
+  }
+  .header__subtitle {
+    height: auto;
+    font-size: 16px;
+    line-height: 20px;
+    max-width: 296px;
+  }
+  .header__btn {
+    width: 285px;
+    min-height: 55px;
+    font-size: 16px;
+    margin-top: 12px;
+  }
+  .header__btn_desktop {
+    display: none;
+  }
+  .header__btn_mobile {
+    display: inline-flex;
+  }
+  .header__btn:hover {
+    background-color: #202027;
+    color: #fff;
+  }
+  /* Звёзды */
+  .decor__star_big {
+    width: 223.52px;
+    top: -103.61px;
+    right: -36.68px;
+  }
+  .decor__star_2 {
+    width: 35px;
+    top: 97px;
+    left: 38px;
+  }
+  .decor__star_3 {
+    width: 21px;
+    top: 64px;
+    left: 92px;
+  }
+  .decor__star_4 {
+    width: 39px;
+    top: 580px;
+    left: auto;
+    right: 32px;
+  }
+  .decor__star_5 {
+    width: 18px;
+    top: 557px;
+    left: auto;
+    right: 84px;
+  }
+  /* Об играх */
+  .about {
+    display: none;
+  }
+  /* Мини-игры*/
+  .mini-games {
+    padding-top: 48px;
+    padding-bottom: 9px;
+  }
+  .mini-games__title {
+    font-size: 40px;
+    line-height: 49px;
+    margin-bottom: 48px;
+  }
+  .mini-games__content {
+    gap: 24px;
+  }
+  .mini-games__decor {
+    display: none;
+  }
+  .mini-game {
+    flex-direction: column;
+    min-height: auto;
+  }
+  .mini-game_reverse {
+    flex-direction: column;
+  }
+  .mini-game__image {
+    width: 100%;
+    height: 285px;
+  }
+  .mini-game__info {
+    width: 100%;
+    padding: 29px 29px 33px;
+  }
+  .mini-game__name {
+    font-size: 32px;
+    line-height: 39px;
+    margin-bottom: 16px;
+  }
+  .mini-game__descr {
+    max-width: 100%;
+    font-size: 16px;
+    line-height: 20px;
+    margin-bottom: 32px;
+  }
+  .mini-game__btn {
+    width: 100%;
+    min-height: 55px;
+    font-size: 16px;
+  }
+  .mini-game__btn:hover {
+    background-color: #202027;
+    color: #fff;
+  }
+  /* Футер */
+  .footer {
+    height: 100px;
+  }
+  .footer__text {
+    font-size: 16px;
+    line-height: 100%;
+  }
+}/*# sourceMappingURL=style.css.map */

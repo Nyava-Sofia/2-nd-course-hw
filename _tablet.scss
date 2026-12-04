@@ -1,0 +1,139 @@
+@media (min-width: 768px) and (max-width:1024px) {
+    .center {
+        padding-left: 24px;
+        padding-right: 24px;
+    }
+
+    /* Добро пожаловать на мой сайт мини-игр */
+    .main {
+        height: auto;
+        padding-top: 150px;
+        padding-bottom: 75px;
+    }
+
+    .header {
+        &__content {
+            width: 100%;
+            max-width: 600px;
+            height: auto;
+            gap: 32px;
+        }
+
+        &__title {
+            height: auto;
+            font-size: 48px;
+            line-height: 58px;
+        }
+
+        &__subtitle {
+            height: auto;
+            font-size: 20px;
+            line-height: 28px;
+        }
+
+        &__btn {
+            &_desktop {
+                display: none;
+            }
+
+            &_mobile {
+                display: inline-flex;
+            }
+        }
+    }
+
+    // Звёзды
+    .decor__star_big {
+        width: 450px;
+        top: -50px;
+        right: -120px;
+    }
+
+    .decor__star_2 {
+        left: 32px;
+    }
+
+    .decor__star_3 {
+        left: 110px;
+    }
+
+    .decor__star_4 {
+        top: auto;
+        bottom: 60px;
+        left: auto;
+        right: 60px;
+    }
+
+    .decor__star_5 {
+        top: auto;
+        bottom: 110px;
+        left: auto;
+        right: 120px;
+    }
+
+    // Об играх
+    .about {
+        display: none;
+    }
+
+    // Мини-игры
+    .mini-games {
+        padding-top: 64px;
+        padding-bottom: 80px;
+
+        &__title {
+            font-size: 48px;
+            line-height: 58px;
+            margin-bottom: 48px;
+        }
+
+        &__content {
+            gap: 24px;
+        }
+
+        &__decor {
+            display: none;
+        }
+    }
+
+    .mini-game {
+        min-height: 360px;
+
+        &__info {
+            padding: 32px;
+            justify-content: center;
+        }
+
+        &__name {
+            font-size: 32px;
+            line-height: 39px;
+            margin-bottom: 16px;
+        }
+
+        &__descr {
+            font-size: 18px;
+            line-height: 24px;
+            margin-bottom: 24px;
+        }
+
+        &__btn {
+            width: 210px;
+            min-height: 55px;
+            font-size: 18px;
+        }
+
+        &__image {
+            height: auto;
+            min-height: 360px;
+        }
+    }
+
+    // Футер
+    .footer {
+        height: 120px;
+
+        &__text {
+            font-size: 20px;
+        }
+    }
+}

@@ -36,8 +36,8 @@ num += 5;
 num -= 3;
 num *= 7;
 num /= 3;
-num += 1;
-num -= 1;
+num++;
+num--;
 alert(num);
 
 // Задание 8
@@ -56,7 +56,7 @@ const userName = prompt("What's your name?");
 alert(`Привет, ${userName}!`);
 
 // Дополнительное задание
-let number = prompt('Загадайте любое число');
+let number = Nymber(prompt('Загадайте любое число'));
 let double = number * 2;
 alert(double);
 let plusTen = double + 10;

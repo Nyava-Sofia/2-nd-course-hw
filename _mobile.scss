@@ -1,0 +1,169 @@
+@media (max-width: 767px) {
+    .center {
+        padding-left: 16px;
+        padding-right: 16px;
+  }
+
+    /* Добро пожаловать на мой сайт мини-игр */
+  .main {
+    height: auto;
+    padding-top: 147px;
+    padding-bottom: 182px;
+  }
+
+  .header {
+    &__content {
+        width: 100%;
+        height: auto;
+        align-items: center;
+        text-align: center;
+        gap: 24px;
+    }
+
+    &__title {
+        height: auto;
+        font-size: 40px;
+        line-height: 49px;
+        max-width: 262px;
+    }
+
+    &__subtitle {
+        height: auto;
+        font-size: 16px;
+        line-height: 20px;
+        max-width: 296px;
+    }
+
+    &__btn {
+        width: 285px;
+        min-height: 55px;
+        font-size: 16px;
+        margin-top: 12px;
+        
+        &_desktop {
+            display: none;
+        }
+
+        &_mobile {
+            display: inline-flex;
+        }
+
+        &:hover {
+            background-color: #202027;
+            color: #fff;
+        }
+    }
+  }
+
+  /* Звёзды */
+  .decor__star_big {
+    width: 223.52px;
+    top: -103.61px;
+    right: -36.68px;
+  }
+
+  .decor__star_2 {
+    width: 35px;
+    top: 97px;
+    left: 38px;
+  }
+
+  .decor__star_3 {
+    width: 21px;
+    top: 64px;
+    left: 92px;
+  }
+
+  .decor__star_4 {
+    width: 39px;
+    top: 580px;
+    left: auto;
+    right: 32px;
+  }
+
+  .decor__star_5 {
+    width: 18px;
+    top: 557px;
+    left: auto;
+    right: 84px;
+  }
+
+  /* Об играх */
+  .about {
+    display: none;
+  }
+
+  /* Мини-игры*/
+  .mini-games {
+    padding-top: 48px;
+    padding-bottom: 9px;
+
+    &__title {
+        font-size: 40px;
+        line-height: 49px;
+        margin-bottom: 48px;
+    }
+
+    &__content {
+        gap: 24px;
+    }
+
+    // Звёзды
+    &__decor {
+        display: none;
+    }
+  }
+
+  .mini-game {
+    flex-direction: column;
+    min-height: auto;
+
+    &_reverse {
+        flex-direction: column;
+    }
+
+    &__image {
+        width: 100%;
+        height: 285px;
+    }
+
+    &__info {
+        width: 100%;
+        padding: 29px 29px 33px;
+    }
+
+    &__name {
+        font-size: 32px;
+        line-height: 39px;
+        margin-bottom: 16px;
+    }
+
+    &__descr {
+        max-width: 100%;
+        font-size: 16px;
+        line-height: 20px;
+        margin-bottom: 32px;
+    }
+
+    &__btn {
+        width: 100%;
+        min-height: 55px;
+        font-size: 16px;
+
+        &:hover {
+            background-color: #202027;
+            color: #fff;
+        }
+    }
+  }
+
+  /* Футер */
+  .footer {
+    height: 100px;
+
+    &__text {
+        font-size: 16px;
+        line-height: 100%;
+    }
+  }
+}
