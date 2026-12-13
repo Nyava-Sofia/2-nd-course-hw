@@ -22,12 +22,15 @@
             Добро пожаловать<br />на мой сайт мини-игр
           </h1>
           <p class="header__subtitle">
-            Тебе предстоит пройти несколько увлекательных игр.<br />
-            Если ты готов, нажимай
+            Тебе предстоит пройти несколько увлекательных игр. Если готов,
+            нажимай
             <span class="header__accent">"Поехали!"</span> и
             <span class="header__accent">приступай</span>.
           </p>
-          <a class="header__btn" href="#about">Поехали!</a>
+          <a class="header__btn header__btn_desktop" href="#about">Поехали!</a>
+          <a class="header__btn header__btn_mobile" href="#mini-games"
+            >Поехали!</a
+          >
         </div>
       </header>
       <div class="main__decor decor" aria-hidden="true">
@@ -156,5 +159,125 @@
         />
       </div>
     </section>
+
+    <section class="mini-games center" id="mini-games">
+      <div class="mini-games__full">
+        <h2 class="mini-games__title">Мини-игры</h2>
+        <div class="mini-games__content">
+          <article class="mini-games__card mini-game mini-game_reverse">
+            <img
+              class="mini-game__image"
+              src="img/Card-preview-1.png"
+              alt="Угадай число"
+            />
+            <div class="mini-game__info">
+              <h3 class="mini-game__name">Угадай число</h3>
+              <p class="mini-game__descr">
+                Попробуй угадать случайное число от 1 до 100.
+              </p>
+              <a class="mini-game__btn" href="#">Играть!</a>
+            </div>
+          </article>
+          <article class="mini-games__card mini-game">
+            <img
+              class="mini-game__image"
+              src="img/Card-preview-2.png"
+              alt="Простая арифметика"
+            />
+            <div class="mini-game__info">
+              <h3 class="mini-game__name">Простая арифметика</h3>
+              <p class="mini-game__descr">
+                Попробуй решить простые арифметические задачи.
+              </p>
+              <a class="mini-game__btn" href="#">Играть!</a>
+            </div>
+          </article>
+          <article class="mini-games__card mini-game mini-game_reverse">
+            <img
+              class="mini-game__image"
+              src="img/Card-preview-3.png"
+              alt="Переверни текст"
+            />
+            <div class="mini-game__info">
+              <h3 class="mini-game__name">Переверни текст</h3>
+              <p class="mini-game__descr">
+                Попробуй ввести текст, который будет перевернут.
+              </p>
+              <a class="mini-game__btn" href="#">Играть!</a>
+            </div>
+          </article>
+          <article class="mini-games__card mini-game">
+            <img
+              class="mini-game__image"
+              src="img/Card-preview-4.png"
+              alt="Камень, ножницы, бумага"
+            />
+            <div class="mini-game__info">
+              <h3 class="mini-game__name">Камень, ножницы, бумага</h3>
+              <p class="mini-game__descr">
+                Сыграй в популярную игру против компьютера.
+              </p>
+              <a class="mini-game__btn" href="#">Играть!</a>
+            </div>
+          </article>
+          <article class="mini-games__card mini-game mini-game_reverse">
+            <img
+              class="mini-game__image"
+              src="img/Card-preview-5.png"
+              alt="Простая викторина"
+            />
+            <div class="mini-game__info">
+              <h3 class="mini-game__name">Простая викторина</h3>
+              <p class="mini-game__descr">
+                Отвечай на вопросы викторины с вариантами ответов.
+              </p>
+              <a class="mini-game__btn" href="#"> Играть!</a>
+            </div>
+          </article>
+          <article class="mini-games__card mini-game">
+            <img
+              class="mini-game__image"
+              src="img/Card-preview-6.png"
+              alt="Генератор случайных цветов"
+            />
+            <div class="mini-game__info">
+              <h3 class="mini-game__name">Генератор случайных цветов</h3>
+              <p class="mini-game__descr">
+                Игра, в которой при клике на кнопку фон страницы меняется на
+                случайный.
+              </p>
+              <a class="mini-game__btn" href="#">Играть!</a>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <div class="mini-games__decor decor" aria-hidden="true">
+        <img
+          class="decor__star decor__star_6"
+          src="img/Star-6.png"
+          alt="star"
+        />
+        <img
+          class="decor__star decor__star_7"
+          src="img/Star-7.png"
+          alt="star"
+        />
+        <img
+          class="decor__star decor__star_8"
+          src="img/Star-8.png"
+          alt="star"
+        />
+        <img
+          class="decor__star decor__star_10"
+          src="img/Star-10.png"
+          alt="star"
+        />
+      </div>
+    </section>
+
+    <footer class="footer center">
+      <p class="footer__text">Все права защищены.</p>
+    </footer>
   </body>
 </html>
