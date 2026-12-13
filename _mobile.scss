@@ -57,9 +57,14 @@
 
   /* Звёзды */
   .decor__star_big {
+    display: none;
+  }
+
+  .decor__star_smart {
+    display: block;
     width: 223.52px;
-    top: -103.61px;
-    right: -36.68px;
+    top: 1px;
+    right: 1px;
   }
 
   .decor__star_2 {
