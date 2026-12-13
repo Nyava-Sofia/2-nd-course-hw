@@ -124,6 +124,10 @@ a, button {
   right: 0;
 }
 
+.decor__star_smart {
+  display: none;
+}
+
 .decor__star_2 {
   top: 94px;
   /* left: 63px; */
@@ -447,6 +451,9 @@ a, button {
     top: -50px;
     right: -120px;
   }
+  .decor__star_smart {
+    display: none;
+  }
   .decor__star_2 {
     left: 32px;
   }
@@ -564,9 +571,13 @@ a, button {
   }
   /* Звёзды */
   .decor__star_big {
+    display: none;
+  }
+  .decor__star_smart {
+    display: block;
     width: 223.52px;
-    top: -103.61px;
-    right: -36.68px;
+    top: 1px;
+    right: 1px;
   }
   .decor__star_2 {
     width: 35px;
