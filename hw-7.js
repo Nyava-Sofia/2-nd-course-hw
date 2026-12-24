@@ -27,7 +27,7 @@ console.log(Math.max(...numArr));
 
 // Задание 5
 function randMath() {
-    console.log(Math.floor((Math.random()*10)));
+    console.log(Math.floor((Math.random()*10)) + 1);
 }
 
 randMath();
