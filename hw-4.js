@@ -4,12 +4,12 @@ for (let i = 0; i < 2; i++) {
 }
 
 // Задание 2
-for (let i = 0; i < 6; i++) {
+for (let i = 1; i < 6; i++) {
     console.log(i);
 }
 
 // Задание 3
-for (let i = 6; i < 23; i++) {
+for (let i = 7; i < 23; i++) {
     console.log(i);
 }
 
